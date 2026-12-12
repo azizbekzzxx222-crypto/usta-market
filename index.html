@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USTA MARKET — Ustalar uchun ishonchli tanlov!</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- TOP UTILITY BAR -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>📍 Toshkent sh., Chilonzor tumani, Usta Shirin ko'chasi 42-uy</span>
+        <span class="divider">|</span>
+        <span>🕒 Dush–Yak: 08:00 – 21:00</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+998901234567" class="top-link">📞 +998 (90) 123-45-67</a>
+        <a href="https://t.me/ustamarket_uz" target="_blank" rel="noopener" class="top-link telegram-link">✈️ Telegram kanal</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyu">☰</button>
+      
+      <a href="#home" class="logo" data-nav="home">
+        <div class="logo-icon">🔨</div>
+        <div class="logo-text">
+          <span class="logo-title">USTA <span>MARKET</span></span>
+          <span class="logo-sub">PROFESSIONAL ASBOBLAR DO'KONI</span>
+        </div>
+      </a>
+
+      <div class="search-box">
+        <input type="text" id="globalSearchInput" placeholder="Mahsulot nomi, brend yoki artikul bo'yicha qidiring (masalan: Drel, Bosch, Perforator)..." autocomplete="off" />
+        <button id="globalSearchBtn" type="button">Qidirish</button>
+      </div>
+
+      <div class="header-actions">
+        <button class="action-btn" data-nav="compare" title="Mahsulotlarni solishtirish">
+          <span class="action-icon">⚖️</span>
+          <span class="action-label">Solishtirish</span>
+          <span class="badge" id="compareCount">0</span>
+        </button>
+
+        <button class="action-btn" data-nav="favorites" title="Sevimlilar">
+          <span class="action-icon">❤️</span>
+          <span class="action-label">Sevimlilar</span>
+          <span class="badge" id="favCount">0</span>
+        </button>
+
+        <button class="action-btn cart-action-btn" data-nav="cart" title="Savatcha">
+          <span class="action-icon">🛒</span>
+          <div class="cart-btn-info">
+            <span class="action-label">Savatcha</span>
+            <span class="cart-mini-total" id="headerCartTotal">0 so'm</span>
+          </div>
+          <span class="badge badge-yellow" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- NAVIGATION BAR (15 SAHIFA / BO'LIMLAR) -->
+    <nav class="main-nav" id="mainNav">
+      <div class="container nav-inner">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-nav="home">Bosh sahifa</a></li>
+          <li><a href="#all" class="nav-link" data-nav="all">Barcha mahsulotlar</a></li>
+          <li><a href="#elektr-asboblar" class="nav-link" data-nav="elektr-asboblar">Elektr asboblar</a></li>
+          <li><a href="#qol-asboblari" class="nav-link" data-nav="qol-asboblari">Qo‘l asboblari</a></li>
+          <li><a href="#qurilish-materiallari" class="nav-link" data-nav="qurilish-materiallari">Qurilish materiallari</a></li>
+          <li><a href="#elektrik" class="nav-link" data-nav="elektrik">Elektrik mahsulotlari</a></li>
+          <li><a href="#santexnika" class="nav-link" data-nav="santexnika">Santexnika</a></li>
+          <li><a href="#himoya" class="nav-link" data-nav="himoya">Himoya vositalari</a></li>
+          <li><a href="#duradgorlik" class="nav-link" data-nav="duradgorlik">Duradgorlik asboblari</a></li>
+          <li><a href="#discounts" class="nav-link nav-discount" data-nav="discounts">🔥 Chegirmalar</a></li>
+          <li><a href="#about" class="nav-link" data-nav="about">Biz haqimizda</a></li>
+          <li><a href="#contact" class="nav-link" data-nav="contact">Aloqa</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN APP CONTAINER -->
+  <main id="appContainer">
+    <!-- VIEW 1: BOSH SAHIFA -->
+    <section id="view-home" class="page-view active">
+      <!-- HERO BANNER -->
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-tag">⚡ 100% ORIGINAL VA KAFOLATLANGAN ASBOB-USKUNALAR</div>
+            <h1>USTA MARKET — USTALAR UCHUN ISHONCHLI TANLOV!</h1>
+            <p>Quruvchilar, elektriklar, santexniklar va duradgorlar uchun professional elektr va qo'l asboblari, qurilish materiallari hamda himoya vositalarining eng katta onlayn bazasi.</p>
+            <div class="hero-buttons">
+              <button class="btn btn-primary btn-lg" data-nav="all">Katalogni ko'rish (105+ mahsulot)</button>
+              <button class="btn btn-outline btn-lg" data-nav="discounts">Chegirmadagi tovarlar 🔥</button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <strong>105+</strong>
+                <span>Turdagi mahsulotlar</span>
+              </div>
+              <div class="stat-item">
+                <strong>15+</strong>
+                <span>Jahon brendlari</span>
+              </div>
+              <div class="stat-item">
+                <strong>24 soat</strong>
+                <span>Tezkor yetkazib berish</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-showcase-card">
+              <div class="showcase-header">
+                <span class="status-dot"></span> PRO-USTA TO'PLAMI
+              </div>
+              <div class="hero-tools-collage" id="heroToolsVisual">
+                <!-- JS orqali studiya sifatidagi asboblar kompozitsiyasi chiziladi -->
+              </div>
+              <div class="showcase-footer">
+                <div>
+                  <small>Boshlang'ich narxlar</small>
+                  <strong>18 000 so'mdan</strong>
+                </div>
+                <button class="btn btn-primary btn-sm" data-nav="elektr-asboblar">Tanlash →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KATEGORIYALAR VITRINASI -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>Asosiy kategoriyalar</h2>
+              <p>Sohangizga mos professional jihozlarni bir zumda toping</p>
+            </div>
+            <button class="btn btn-dark" data-nav="all">Barchasini ko'rish →</button>
+          </div>
+          <div class="categories-grid" id="homeCategoriesGrid"></div>
+        </div>
+      </div>
+
+      <!-- MASHHUR BRENDLAR -->
+      <div class="section-block bg-dark-stripe">
+        <div class="container">
+          <div class="section-header light">
+            <div>
+              <h2>Mashhur jahon brendlari</h2>
+              <p>Rasmiy kafolatga ega ishonchli ishlab chiqaruvchilar</p>
+            </div>
+          </div>
+          <div class="brands-grid" id="brandsGrid"></div>
+        </div>
+      </div>
+
+      <!-- CHEGIRMADAGI MAHSULOTLAR -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>🔥 Qaynoq chegirmalar</h2>
+              <p>Eng ommabop asbob-uskunalar maxsus arzonlashtirilgan narxlarda</p>
+            </div>
+            <button class="btn btn-primary" data-nav="discounts">Barcha chegirmalar →</button>
+          </div>
+          <div class="products-grid" id="homeDiscountProducts"></div>
+        </div>
+      </div>
+
+      <!-- YANGI KELGAN MAHSULOTLAR -->
+      <div class="section-block bg-gray">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>🆕 Yangi kelgan mahsulotlar</h2>
+              <p>Omborga yangi keltirilgan zamonaviy uskunalar</p>
+            </div>
+            <button class="btn btn-dark" data-nav="all">Barcha yangiliklar →</button>
+          </div>
+          <div class="products-grid" id="homeNewProducts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: KATALOG VA KATEGORIYALAR (Barcha mahsulotlar, 7 kategoriya, Chegirmalar) -->
+    <section id="view-catalog" class="page-view">
+      <div class="container catalog-layout">
+        <!-- SIDEBAR FILTERS -->
+        <aside class="catalog-sidebar" id="catalogSidebar">
+          <div class="sidebar-header">
+            <h3>🔍 Filtrlar</h3>
+            <button class="btn-text" id="resetFiltersBtn">Tozalash</button>
+          </div>
+
+          <div class="filter-group">
+            <h4>Kategoriya</h4>
+            <div class="filter-list" id="sidebarCategoryList"></div>
+          </div>
+
+          <div class="filter-group">
+            <h4>Ishlab chiqaruvchi brend</h4>
+            <div class="filter-list scrollable-list" id="sidebarBrandList"></div>
+          </div>
+
+          <div class="filter-group">
+            <h4>Narx oralig'i (so'm)</h4>
+            <div class="price-inputs">
+              <input type="number" id="minPriceInput" placeholder="Dan: 0" />
+              <input type="number" id="maxPriceInput" placeholder="Gacha: 10 000 000" />
+            </div>
+            <button class="btn btn-dark btn-block btn-sm" id="applyPriceFilterBtn" style="margin-top:8px;">Narxni qo'llash</button>
+          </div>
+
+          <div class="filter-group">
+            <h4>Maxsus tanlov</h4>
+            <label class="checkbox-label">
+              <input type="checkbox" id="filterDiscountOnly" /> Faqat chegirmadagilar
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="filterNewOnly" /> Faqat yangi kelganlar
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="filterBestsellerOnly" /> Eng ko‘p sotilganlar
+            </label>
+          </div>
+        </aside>
+
+        <!-- CATALOG CONTENT -->
+        <div class="catalog-main">
+          <div class="catalog-top-bar">
+            <div>
+              <h1 id="catalogTitle">Barcha mahsulotlar</h1>
+              <p id="catalogSubtitle">Jami mahsulotlar soni: <strong id="catalogResultCount">0</strong> ta</p>
+            </div>
+            <div class="catalog-controls">
+              <button class="btn btn-dark mobile-filter-toggle" id="mobileFilterToggle">⚙️ Filtrlar</button>
+              <select id="sortSelect" class="sort-select" aria-label="Saralash">
+                <option value="default">Saralash: Odatiy</option>
+                <option value="price-asc">Eng arzon mahsulotlar</option>
+                <option value="price-desc">Eng qimmat mahsulotlar</option>
+                <option value="discount">Chegirma foizi bo'yicha</option>
+                <option value="bestseller">Eng ko‘p sotilganlar</option>
+                <option value="newest">Yangi kelgan mahsulotlar</option>
+                <option value="rating">Yuqori reyting bo'yicha</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="products-grid" id="catalogProductsGrid"></div>
+          <div id="emptyCatalogState" class="empty-state hidden">
+            <div class="empty-icon">🔎</div>
+            <h3>Hech qanday mahsulot topilmadi</h3>
+            <p>Qidiruv so'zini o'zgartirib ko'ring yoki filtrlarni tozalang.</p>
+            <button class="btn btn-primary" id="clearSearchAndFiltersBtn">Barcha mahsulotlarni ko'rsatish</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: MAHSULOT HAQIDA BATAFSIL SAHIFA -->
+    <section id="view-product-detail" class="page-view">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="#home" data-nav="home">Bosh sahifa</a> /
+          <a href="#all" data-nav="all">Katalog</a> /
+          <span id="detailBreadcrumbName">Mahsulot</span>
+        </div>
+        <div id="productDetailContainer" class="product-detail-wrapper"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: SEVIMLILAR -->
+    <section id="view-favorites" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h1>❤️ Sevimli mahsulotlarim</h1>
+            <p>Saqlab qo'yilgan asbob-uskunalar ro'yxati (localStorage orqali saqlanadi)</p>
+          </div>
+          <button class="btn btn-outline-dark" id="clearFavoritesBtn">Ro'yxatni tozalash</button>
+        </div>
+        <div class="products-grid" id="favoritesGrid"></div>
+        <div id="emptyFavoritesState" class="empty-state hidden">
+          <div class="empty-icon">💔</div>
+          <h3>Sevimlilar ro'yxati bo'sh</h3>
+          <p>Mahsulot kartochkasidagi yurakcha tugmasini bosib o'zingizga yoqqan tovarlarni saqlang.</p>
+          <button class="btn btn-primary" data-nav="all">Mahsulotlarni ko'rish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: MAHSULOTLARNI SOLISHTIRISH -->
+    <section id="view-compare" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h1>⚖️ Mahsulotlarni solishtirish</h1>
+            <p>Texnik xususiyatlar va narxlarni yonma-yon taqqoslang (maksimal 4 ta mahsulot)</p>
+          </div>
+          <button class="btn btn-outline-dark" id="clearCompareBtn">Solishtirishni tozalash</button>
+        </div>
+        <div id="compareContainer" class="compare-table-wrapper"></div>
+        <div id="emptyCompareState" class="empty-state hidden">
+          <div class="empty-icon">⚖️</div>
+          <h3>Solishtirish uchun mahsulot tanlanmagan</h3>
+          <p>Mahsulot kartochkasidagi "⚖️" tugmasini bosib kamida 2 ta mahsulot qo'shing.</p>
+          <button class="btn btn-primary" data-nav="all">Katalogga o'tish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 6: SAVATCHA -->
+    <section id="view-cart" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h1>🛒 Savatcha</h1>
+            <p>Buyurtma berishdan oldin mahsulotlar sonini tekshiring</p>
+          </div>
+          <button class="btn btn-outline-dark" id="clearCartBtn">Savatchani tozalash</button>
+        </div>
+
+        <div id="cartContentLayout" class="cart-layout">
+          <div class="cart-items-list" id="cartItemsList"></div>
+          <div class="cart-summary-card" id="cartSummaryCard"></div>
+        </div>
+
+        <div id="emptyCartState" class="empty-state hidden">
+          <div class="empty-icon">🛒</div>
+          <h3>Savatchangiz hozircha bo'sh</h3>
+          <p>Ustaxona yoki qurilish ishlari uchun kerakli jihozlarni tanlang.</p>
+          <button class="btn btn-primary" data-nav="all">Xaridni boshlash</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 7: BUYURTMA BERISH -->
+    <section id="view-checkout" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h1>📦 Buyurtmani rasmiylashtirish</h1>
+            <p>Ma'lumotlaringizni kiriting — operatorimiz tez orada bog'lanadi</p>
+          </div>
+          <button class="btn btn-outline-dark" data-nav="cart">← Savatchaga qaytish</button>
+        </div>
+
+        <div class="checkout-layout">
+          <form id="checkoutForm" class="checkout-form-card">
+            <h3>1. Qabul qiluvchi ma'lumotlari</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="custName">Ism va familiya *</label>
+                <input type="text" id="custName" required placeholder="Masalan: Sardor Karimov" />
+              </div>
+              <div class="form-group">
+                <label for="custPhone">Telefon raqami *</label>
+                <input type="tel" id="custPhone" required placeholder="+998 90 123 45 67" />
+              </div>
+              <div class="form-group">
+                <label for="custRegion">Viloyat va shahar *</label>
+                <select id="custRegion" required>
+                  <option value="">Tanlang...</option>
+                  <option value="Toshkent shahri">Toshkent shahri (Yetkazish: 30 000 so'm)</option>
+                  <option value="Toshkent viloyati">Toshkent viloyati (Yetkazish: 45 000 so'm)</option>
+                  <option value="Samarqand viloyati">Samarqand viloyati (Yetkazish: 55 000 so'm)</option>
+                  <option value="Buxoro viloyati">Buxoro viloyati (Yetkazish: 60 000 so'm)</option>
+                  <option value="Farg'ona viloyati">Farg'ona viloyati (Yetkazish: 55 000 so'm)</option>
+                  <option value="Andijon viloyati">Andijon viloyati (Yetkazish: 55 000 so'm)</option>
+                  <option value="Namangan viloyati">Namangan viloyati (Yetkazish: 55 000 so'm)</option>
+                  <option value="Qashqadaryo viloyati">Qashqadaryo viloyati (Yetkazish: 60 000 so'm)</option>
+                  <option value="Surxondaryo viloyati">Surxondaryo viloyati (Yetkazish: 65 000 so'm)</option>
+                  <option value="Xorazm viloyati">Xorazm viloyati (Yetkazish: 65 000 so'm)</option>
+                  <option value="Navoiy viloyati">Navoiy viloyati (Yetkazish: 55 000 so'm)</option>
+                  <option value="Jizzax viloyati">Jizzax viloyati (Yetkazish: 50 000 so'm)</option>
+                  <option value="Sirdaryo viloyati">Sirdaryo viloyati (Yetkazish: 45 000 so'm)</option>
+                  <option value="Qoraqalpog'iston Resp.">Qoraqalpog'iston Resp. (Yetkazish: 70 000 so'm)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="custPayment">To'lov turi</label>
+                <select id="custPayment">
+                  <option value="Naqd pul (Qabul qilganda)">Naqd pul (Qabul qilganda)</option>
+                  <option value="Click / Payme / Uzum Bank">Click / Payme / Uzum Bank</option>
+                  <option value="Korporativ pul o'tkazish (Perechisleniye)">Korporativ pul o'tkazish (Perechisleniye)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="custAddress">Yetkazib berish manzili (Tuman, ko'cha, uy/mo'ljal) *</label>
+              <textarea id="custAddress" rows="3" required placeholder="Masalan: Yunusobod tumani, 4-kvartal, 18-uy, 12-xonadon. Mo'ljal: Mega Planet yonida"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="custComment">Qo'shimcha izoh (ixtiyoriy)</label>
+              <input type="text" id="custComment" placeholder="Kuryer uchun qo'shimcha ma'lumot..." />
+            </div>
+
+            <div class="integration-notice" id="backendStatusBox">
+              <strong>ℹ️ Buyurtma yuborish tizimi holati:</strong>
+              <p>Hozirda sayt avtonom (Frontend Demo) rejimida ishlamoqda — server yoki Telegram Bot API ulanmagan. Buyurtmani tasdiqlaganingizda ma'lumotlar lokal saqlanadi hamda Telegram/Operatorga yuborish uchun tayyor buyurtma cheki shakllantiriladi.</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Buyurtmani rasmiylashtirish</button>
+          </form>
+
+          <div class="checkout-order-summary" id="checkoutSummaryBox"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 8: BIZ HAQIMIZDA -->
+    <section id="view-about" class="page-view">
+      <div class="container">
+        <div class="about-hero">
+          <div class="about-text">
+            <span class="hero-tag">USTA MARKET HAQIDA</span>
+            <h1>O'zbekiston ustalarining 1-raqamli ishonchli hamkori</h1>
+            <p><strong>USTA MARKET</strong> — bu oddiy do'kon emas, balki qurilish, ta'mirlash, elektrotexnika, santexnika va duradgorlik sohasidagi mutaxassislar uchun yaratilgan professional ekotizimdir.</p>
+            <p>Biz Bosch, Makita, DeWalt, Stanley, Knauf, Schneider Electric, Grohe kabi jahonning yetakchi brendlaridan to'g'ridan-to'g'ri original mahsulotlarni yetkazib beramiz. Har bir elektr asbob rasmiy kafolat va servis xizmatiga ega.</p>
+          </div>
+          <div class="about-cards-grid">
+            <div class="info-card">
+              <div class="info-card-icon">🛡️</div>
+              <h3>100% Original Kafolat</h3>
+              <p>Soxta mahsulotlarga o'rin yo'q. Barcha elektr uskunalar zavod kafolati bilan sotiladi.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🚚</div>
+              <h3>Respublika bo'ylab yetkazish</h3>
+              <p>Toshkent shahrida 3 soat ichida, barcha viloyatlarga 24–48 soatda yetkazib beramiz.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🧰</div>
+              <h3>Ustalar uchun maxsus chegirmalar</h3>
+              <p>Doimiy mijozlar, brigadalar va qurilish kompaniyalari uchun ulgurji narxlar amal qiladi.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🔧</div>
+              <h3>Xususiy servis markazi</h3>
+              <p>Sotib olingan asboblarni ta'mirlash va ehtiyot qismlar bilan ta'minlash xizmati mavjud.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 9: ALOQA -->
+    <section id="view-contact" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h1>📞 Biz bilan bog'lanish</h1>
+            <p>Savollaringiz bormi? Mutaxassislarimiz uskunalar tanlashda yordam berishadi</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3>Markaziy do'kon va ombor</h3>
+            <ul class="contact-list">
+              <li><strong>📍 Manzil:</strong> Toshkent shahri, Chilonzor tumani, Usta Shirin ko'chasi, 42-uy</li>
+              <li><strong>📞 Telefon:</strong> <a href="tel:+998901234567">+998 (90) 123-45-67</a></li>
+              <li><strong>☎️ Call-markaz:</strong> <a href="tel:+998712008899">+998 (71) 200-88-99</a></li>
+              <li><strong>✈️ Telegram:</strong> <a href="https://t.me/ustamarket_uz" target="_blank" rel="noopener">@ustamarket_uz</a></li>
+              <li><strong>📧 Email:</strong> info@ustamarket.uz</li>
+              <li><strong>🕒 Ish vaqti:</strong> Har kuni dam olish kunlarisiz 08:00 dan 21:00 gacha</li>
+            </ul>
+            <div class="contact-quick-btns">
+              <a href="tel:+998901234567" class="btn btn-primary">📞 Qo'ng'iroq qilish</a>
+              <a href="https://t.me/ustamarket_uz" target="_blank" rel="noopener" class="btn btn-dark">✈️ Telegramdan yozish</a>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form-card">
+            <h3>Qayta aloqa so'rovi</h3>
+            <div class="form-group">
+              <label for="contactName">Ismingiz *</label>
+              <input type="text" id="contactName" required placeholder="Ismingizni kiriting" />
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">Telefon raqamingiz *</label>
+              <input type="tel" id="contactPhone" required placeholder="+998 90 000 00 00" />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Savol yoki xabar *</label>
+              <textarea id="contactMessage" rows="4" required placeholder="Qaysi asbob yoki material bo'yicha maslahat kerak?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Xabarni tayyorlash</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FLOATING QUICK CONTACT BUTTONS -->
+  <div class="floating-contacts">
+    <a href="https://t.me/ustamarket_uz" target="_blank" rel="noopener" class="float-btn float-tg" title="Telegram orqali bog'lanish">✈️</a>
+    <a href="tel:+998901234567" class="float-btn float-phone" title="Telefon orqali tez bog'lanish">📞</a>
+  </div>
+
+  <!-- ORDER CONFIRMATION MODAL -->
+  <div class="modal-overlay hidden" id="orderModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span class="modal-badge-warning">⚠️ FRONTEND DEMO REJIMI (BACKEND ULANMAGAN)</span>
+        <button class="modal-close" id="closeOrderModal">✕</button>
+      </div>
+      <div class="modal-body" id="orderModalBody"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo footer-logo">
+          <div class="logo-icon">🔨</div>
+          <div class="logo-text">
+            <span class="logo-title">USTA <span>MARKET</span></span>
+            <span class="logo-sub">PROFESSIONAL ASBOBLAR</span>
+          </div>
+        </div>
+        <p class="footer-desc">Ustalar, quruvchilar, elektriklar, santexniklar va duradgorlar uchun professional asbob-uskunalar hamda qurilish materiallari onlayn do'koni.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kategoriyalar</h4>
+        <ul>
+          <li><a href="#elektr-asboblar" data-nav="elektr-asboblar">Elektr asboblar</a></li>
+          <li><a href="#qol-asboblari" data-nav="qol-asboblari">Qo‘l asboblari</a></li>
+          <li><a href="#qurilish-materiallari" data-nav="qurilish-materiallari">Qurilish materiallari</a></li>
+          <li><a href="#elektrik" data-nav="elektrik">Elektrik mahsulotlari</a></li>
+          <li><a href="#santexnika" data-nav="santexnika">Santexnika</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bo'limlar</h4>
+        <ul>
+          <li><a href="#himoya" data-nav="himoya">Himoya vositalari</a></li>
+          <li><a href="#duradgorlik" data-nav="duradgorlik">Duradgorlik asboblari</a></li>
+          <li><a href="#discounts" data-nav="discounts">Chegirmalar</a></li>
+          <li><a href="#about" data-nav="about">Biz haqimizda</a></li>
+          <li><a href="#contact" data-nav="contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aloqa va Manzil</h4>
+        <p>📍 Toshkent sh., Usta Shirin 42-uy</p>
+        <p>📞 <a href="tel:+998901234567">+998 (90) 123-45-67</a></p>
+        <p>✈️ <a href="https://t.me/ustamarket_uz" target="_blank" rel="noopener">@ustamarket_uz</a></p>
+        <p>🕒 Har kuni: 08:00 – 21:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 USTA MARKET. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
